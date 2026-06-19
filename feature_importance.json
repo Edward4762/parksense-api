@@ -1,0 +1,22 @@
+{
+    "Historical Hour+Weekday Pattern": 8.766416,
+    "Location Cluster": 8.197787,
+    "Historical Hour Pattern": 7.097295,
+    "Rolling Mean 24 Hours": 5.998149,
+    "Rolling Mean 336 Hours": 5.861149,
+    "Rolling Mean 72 Hours": 5.552476,
+    "Rolling Mean 168 Hours": 5.499338,
+    "Hour Cosine": 4.803768,
+    "Hour Sine": 4.416697,
+    "Hour": 4.151308,
+    "Weekday": 4.024431,
+    "Lag 48 Hours": 3.776138,
+    "Month": 3.479685,
+    "Lag 2 Hours": 3.398386,
+    "Rolling Mean 6 Hours": 3.330645,
+    "Lag 24 Hours": 3.312361,
+    "Lag 1 Hour": 3.289546,
+    "Violation Type": 3.243269,
+    "Lag 336 Hours": 3.163819,
+    "Lag 168 Hours": 2.860316
+}

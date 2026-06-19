@@ -1,0 +1,806 @@
+{
+    "status": "success",
+    "count": 3489,
+    "repeat_offenders": [
+        {
+            "vehicle_number": "FKN00GL4424",
+            "total_violations": 55,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL3514",
+            "total_violations": 42,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 3,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL17863",
+            "total_violations": 41,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL9771",
+            "total_violations": 41,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 19,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2906",
+            "total_violations": 35,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP170 - Dr. Bheem Rao Palace, Chord Road",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL15265",
+            "total_violations": 34,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL14092",
+            "total_violations": 34,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1875",
+            "total_violations": 30,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL19337",
+            "total_violations": 30,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL9852",
+            "total_violations": 29,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1175",
+            "total_violations": 28,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL15753",
+            "total_violations": 28,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1118",
+            "total_violations": 28,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP026 - 1st Block Junction, Rajajinagar",
+            "top_hour": 1,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL8041",
+            "total_violations": 27,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL8564",
+            "total_violations": 27,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL20818",
+            "total_violations": 26,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL8361",
+            "total_violations": 26,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL24601",
+            "total_violations": 26,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0420",
+            "total_violations": 26,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP020 - Hosahalli Metro Station",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL25480",
+            "total_violations": 25,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 20,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1498",
+            "total_violations": 25,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"NO PARKING\",\"DEFECTIVE NUMBER PLATE\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL32387",
+            "total_violations": 25,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 19,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7963",
+            "total_violations": 25,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0395",
+            "total_violations": 24,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP044 - Sagar Theatre Junction",
+            "top_hour": 22,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2819",
+            "total_violations": 24,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0635",
+            "total_violations": 24,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 3,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2445",
+            "total_violations": 24,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "No Junction",
+            "top_hour": 22,
+            "top_violation": "[\"PARKING IN A MAIN ROAD\",\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL9182",
+            "total_violations": 24,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP027 - Modi Bridge Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2692",
+            "total_violations": 24,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP020 - Hosahalli Metro Station",
+            "top_hour": 1,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6355",
+            "total_violations": 23,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 3,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL21720",
+            "total_violations": 23,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL17388",
+            "total_violations": 23,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP032 - Windsor Circle",
+            "top_hour": 23,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0333",
+            "total_violations": 23,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL13920",
+            "total_violations": 23,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2817",
+            "total_violations": 23,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 2,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6443",
+            "total_violations": 23,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "No Junction",
+            "top_hour": 22,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL22956",
+            "total_violations": 23,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP032 - Windsor Circle",
+            "top_hour": 22,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6310",
+            "total_violations": 22,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL104980",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL18629",
+            "total_violations": 22,
+            "vehicle_type": "UNKNOWN",
+            "top_junction": "No Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL9334",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6353",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 5,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2850",
+            "total_violations": 22,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP020 - Hosahalli Metro Station",
+            "top_hour": 22,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL16746",
+            "total_violations": 22,
+            "vehicle_type": "SCHOOL VEHICLE",
+            "top_junction": "No Junction",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL9526",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL14399",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL4303",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL35922",
+            "total_violations": 22,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL12732",
+            "total_violations": 22,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7910",
+            "total_violations": 22,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP044 - Sagar Theatre Junction",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL5362",
+            "total_violations": 22,
+            "vehicle_type": "CAR",
+            "top_junction": "No Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL22258",
+            "total_violations": 21,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "No Junction",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL8015",
+            "total_violations": 21,
+            "vehicle_type": "UNKNOWN",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL3743",
+            "total_violations": 21,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6334",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 5,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL17172",
+            "total_violations": 21,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 2,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL3531",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0636",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 22,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL18794",
+            "total_violations": 21,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP044 - Sagar Theatre Junction",
+            "top_hour": 22,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL11028",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP095 - Satellite Bus Stand, Mysore Road",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL22063",
+            "total_violations": 21,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL8043",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6006",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL23079",
+            "total_violations": 21,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL11475",
+            "total_violations": 21,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 20,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL18528",
+            "total_violations": 21,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0907",
+            "total_violations": 21,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "No Junction",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6860",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 20,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7998",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP016 - 5th Main Road, RPC Layout",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL24261",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6946",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP032 - Windsor Circle",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL24467",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 5,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL10449",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 20,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL3018",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP020 - Hosahalli Metro Station",
+            "top_hour": 23,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL18309",
+            "total_violations": 20,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "No Junction",
+            "top_hour": 8,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL3688",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL25402",
+            "total_violations": 20,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL22537",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7760",
+            "total_violations": 20,
+            "vehicle_type": "PASSENGER AUTO",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL18074",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7612",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "No Junction",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1048",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 1,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL19006",
+            "total_violations": 20,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP020 - Hosahalli Metro Station",
+            "top_hour": 22,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1243",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+            "top_hour": 21,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7586",
+            "total_violations": 20,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL1199",
+            "total_violations": 20,
+            "vehicle_type": "MOTOR CYCLE",
+            "top_junction": "BTP042 - Minsk Square Junction (CTO)",
+            "top_hour": 0,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0734",
+            "total_violations": 20,
+            "vehicle_type": "CAR",
+            "top_junction": "No Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL11463",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 2,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL2735",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 4,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL4020",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP023 - Mahalaxmi Layout Entrance",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL21004",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP023 - Mahalaxmi Layout Entrance",
+            "top_hour": 5,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL12905",
+            "total_violations": 19,
+            "vehicle_type": "MAXI-CAB",
+            "top_junction": "No Junction",
+            "top_hour": 23,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL7916",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP044 - Sagar Theatre Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL56080",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 6,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL33465",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP058 - Subbanna Junction",
+            "top_hour": 21,
+            "top_violation": "[\"NO PARKING\",\"DEFECTIVE NUMBER PLATE\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL6219",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP023 - Mahalaxmi Layout Entrance",
+            "top_hour": 2,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL20898",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP040 - Elite Junction",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL32651",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL10831",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "BTP051 - Safina Plaza Junction",
+            "top_hour": 3,
+            "top_violation": "[\"NO PARKING\"]"
+        },
+        {
+            "vehicle_number": "FKN00GL0954",
+            "total_violations": 19,
+            "vehicle_type": "SCOOTER",
+            "top_junction": "No Junction",
+            "top_hour": 4,
+            "top_violation": "[\"WRONG PARKING\"]"
+        }
+    ]
+}
